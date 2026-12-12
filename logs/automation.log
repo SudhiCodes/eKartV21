@@ -34,3 +34,15 @@
 2026-12-12 11:37:49 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
 2026-12-12 11:37:52 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
 2026-12-12 11:37:54 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2026-12-12 14:28:24 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\sudhi\SelJavaWorkspace\eKartV21\Master.xml
+
+2026-12-12 14:28:37 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-12-12 14:28:37 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-12-12 14:28:39 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-12-12 14:28:39 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-12-12 14:28:45 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-12-12 14:28:45 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2026-12-12 14:28:45 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-12-12 14:28:51 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2026-12-12 14:28:54 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
