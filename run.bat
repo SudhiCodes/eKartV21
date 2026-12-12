@@ -1,2 +1,2 @@
-cd C:\Automation\myworkspaces\seleniumwebdriver\OpencartV121
+cd C:\Users\sudhi\SelJavaWorkspace\eKartV21
 mvn test
